@@ -1,7 +1,7 @@
 # Projek UAS PM — Asisten UU Pelindungan Data Pribadi & UU ITE (RAG Chatbot)
 
 **Kelas:** [ A] · **Kelompok:** [Meshack_Devin] · **Anggota:** [Meshack A. A. Runtunuwu/240713099]/[Devin Oktarian/240712795]
-**Demo (Streamlit Cloud):** (https://uas-deeplearning-a-meshack-devin.streamlit.app/)
+**Demo (Streamlit Cloud):** (https://projek-uas-pm-a-meshack-devin.streamlit.app/)
 
 Chatbot tanya-jawab berbasis **RAG (Retrieval-Augmented Generation)** yang menjawab pertanyaan hanya dari dua undang-undang,
 dengan menampilkan pasal/dokumen sumber di setiap jawaban. *Bukan nasihat hukum.*
