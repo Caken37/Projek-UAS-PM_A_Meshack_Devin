@@ -1,0 +1,5 @@
+Link GitHub     :https://github.com/Caken37/UAS_DL
+Link Dataset    : https://s.mkri.id/public/content/infoumum/undang/pdf/Anotasi_151_UU%20No.%2027%20thn%202022%20PDP%20-hype.pdf
+                  https://peraturan.bpk.go.id/Details/274494/uu-no-1-tahun-2024
+
+Link Streamlit  : https://uas-deeplearning-a-meshack-devin.streamlit.app/
